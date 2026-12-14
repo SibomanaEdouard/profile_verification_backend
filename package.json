@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "main": "server.js",
   "scripts": {
-    "start": "node init && node server.js",
-    "dev": "node init && nodemon server.js",
+    "start": "node init && node initiate && node server.js",
+    "dev": "node init && node initiate && nodemon server.js",
     "test": "jest"
   },
   "keywords": [],
